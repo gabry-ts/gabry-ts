@@ -1,95 +1,74 @@
-<div align="center">
+<p>
+  <a href="https://partiti.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Gabriele Partiti builds backends, Syna, Virta and Kaiku. Senior backend engineer, AI solution architect, Claude Community Ambassador.">
+    </picture>
+  </a>
+</p>
 
-# Hey, I'm Gabry
+I design, write and run production systems: AWS backends, CI/CD, legacy-to-cloud migrations and, since 2022, RAG pipelines, agents and MCP servers. I'm based in Turin and work remotely.
 
-**Solution Architect AI** · Senior Backend Engineer · 12+ years hands-on
+I'm also a Claude Community Ambassador and co-founder of [Claude Torino](https://claudetorino.dev), free monthly meetups for people who build with Claude.
 
-*I build the systems behind the systems — RAG, agents, MCP, cloud-native AWS*
+[partiti.dev](https://partiti.dev) · [LinkedIn](https://www.linkedin.com/in/gabrielepartiti/) · [gabriele@partiti.dev](mailto:gabriele@partiti.dev)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-partiti.dev-D4FF3A?style=for-the-badge&logoColor=black)](https://partiti.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielepartiti/)
-[![Email](https://img.shields.io/badge/gabriele@partiti.dev-0a0a0a?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:gabriele@partiti.dev)
-
-</div>
-
----
-
-### About
-
-Solution Architect AI and Senior Backend Engineer with 12+ years shipping production systems across industries. Currently designing and implementing enterprise RAG pipelines, multi-step AI agents, Model Context Protocol integrations, and cloud-native AWS architectures. 39+ Docker stacks in the homelab and counting.
-
-**IT/CH · Turin · Remote worldwide · [partiti.dev](https://partiti.dev)**
-
----
-
-### Open Source
+### Open source
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td width="50%" valign="top">
+<br>
+<a href="https://usesyna.com"><img src="https://raw.githubusercontent.com/usesyna/syna/main/website/public/icon.svg" width="48" height="48" alt="Syna"></a><br>
+<b><a href="https://usesyna.com">Syna</a></b>
 
-**[mcp-harness](https://github.com/gabry-ts/mcp-harness)**<br>
-[![npm](https://img.shields.io/npm/v/mcp-harness?style=flat-square&color=CB3837)](https://www.npmjs.com/package/mcp-harness)
-[![GitHub Stars](https://img.shields.io/github/stars/gabry-ts/mcp-harness?style=flat-square)](https://github.com/gabry-ts/mcp-harness)<br>
-In-memory testing toolkit for MCP servers<br>
-`supertest` for Model Context Protocol
+A self-hosted workspace where people and AI agents share one memory: pages, databases, chat and whiteboards, with an MCP server built in.
 
-</td>
-<td align="center" width="33%">
-
-**[n8n-starter](https://github.com/gabry-ts/n8n-starter)**<br>
-[![GitHub Stars](https://img.shields.io/github/stars/gabry-ts/n8n-starter?style=flat-square)](https://github.com/gabry-ts/n8n-starter)<br>
-GitOps for n8n — version workflows,<br>
-let AI agents create automations
+[Code](https://github.com/usesyna/syna) · [Docs](https://usesyna.com/docs/) · AGPL-3.0<br><br>
 
 </td>
-<td align="center" width="33%">
+<td width="50%" valign="top">
+<br>
+<a href="https://usevirta.com"><img src="https://raw.githubusercontent.com/usevirta/virta/main/apps/site/public/favicon.svg" width="48" height="48" alt="Virta"></a><br>
+<b><a href="https://usevirta.com">Virta</a></b>
 
-**[forti-proxy](https://github.com/gabry-ts/forti-proxy)**<br>
-[![GHCR](https://img.shields.io/badge/ghcr.io-ready-blue?style=flat-square)](https://github.com/gabry-ts/forti-proxy/pkgs/container/forti-proxy)
-[![GitHub Stars](https://img.shields.io/github/stars/gabry-ts/forti-proxy?style=flat-square)](https://github.com/gabry-ts/forti-proxy)<br>
-Fortinet VPN in Docker — SOCKS5/HTTP<br>
-proxy, no FortiClient needed
+A design tool for live web pages. Your team and your agents edit real HTML, CSS and JavaScript on one canvas.
+
+[Code](https://github.com/usevirta/virta) · [Docs](https://usevirta.com/docs) · AGPL-3.0<br><br>
 
 </td>
 </tr>
 <tr>
-<td align="center" width="33%">
+<td width="50%" valign="top">
+<br>
+<a href="https://apps.partiti.dev/#kaiku"><img src="https://raw.githubusercontent.com/gabry-ts/kaiku/main/docs/images/icon.png" width="56" height="56" alt="Kaiku"></a><br>
+<b><a href="https://apps.partiti.dev/#kaiku">Kaiku</a></b>
 
-**[ha-light-sync-master](https://github.com/gabry-ts/ha-light-sync-master)**<br>
-[![GitHub Stars](https://img.shields.io/github/stars/gabry-ts/ha-light-sync-master?style=flat-square)](https://github.com/gabry-ts/ha-light-sync-master)<br>
-Home Assistant integration — virtual<br>
-master light to sync multiple lights
+Records and transcribes calls on your Mac. No subscription, a bot only when you send one, and an MCP server for your agents.
+
+[Code](https://github.com/gabry-ts/kaiku) · [Download](https://github.com/gabry-ts/kaiku/releases/latest) · GPL-3.0<br><br>
 
 </td>
-<td></td>
-<td></td>
+<td width="50%" valign="top">
+<br>
+<a href="https://github.com/gabry-ts/tuuli"><img src="https://raw.githubusercontent.com/gabry-ts/tuuli/main/docs/images/icon.png" width="56" height="56" alt="Tuuli"></a><a href="https://github.com/gabry-ts/kiito"><img src="https://raw.githubusercontent.com/gabry-ts/kiito/main/docs/images/icon.png" width="56" height="56" alt="Kiito"></a><a href="https://github.com/gabry-ts/mittari"><img src="https://raw.githubusercontent.com/gabry-ts/mittari/main/docs/images/icon.png" width="56" height="56" alt="Mittari"></a><a href="https://github.com/gabry-ts/kello"><img src="https://raw.githubusercontent.com/gabry-ts/kello/main/docs/images/icon.png" width="56" height="56" alt="Kello"></a><br>
+<b><a href="https://apps.partiti.dev">More Mac apps</a></b>
+
+Tuuli for temperatures and fan control, Kiito to scroll with a trackball, Mittari for Claude Code and Codex usage, Kello for your calendar.
+
+[apps.partiti.dev](https://apps.partiti.dev) · GPL-3.0<br><br>
+
+</td>
 </tr>
 </table>
 
----
+### Developer tools
+
+- [mcp-harness](https://github.com/gabry-ts/mcp-harness): in-memory tests for MCP servers, what supertest is for HTTP
+- [n8n-starter](https://github.com/gabry-ts/n8n-starter): GitOps for n8n, with versioned workflows that agents can create and manage
+- [nvim](https://github.com/gabry-ts/nvim): the Neovim config behind the banner
 
 ### Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-
----
-
-<div align="center">
-
-```
-:wq
-```
-
-</div>
+**Backend:** TypeScript, Node.js, NestJS, Python, PostgreSQL, Redis, Kafka<br>
+**Infrastructure:** AWS, Terraform, Docker, Kubernetes
